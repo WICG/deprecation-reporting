@@ -39,11 +39,12 @@ spec: ECMASCRIPT; urlPrefix: https://tc39.github.io/ecma262/
     <pre>
       Reporting-Endpoints: default="https://example.com/reports"
     </pre>
+  </div>
 
 </section>
 
 <section>
-  <h2 id="deprecation-report">Deprecation Reports</h3>
+  <h2 id="deprecation-report">Deprecation Reports</h2>
 
   <dfn>Deprecation reports</dfn> indicate that a browser API or feature has been
   used which is expected to stop working in a future update to the browser.
